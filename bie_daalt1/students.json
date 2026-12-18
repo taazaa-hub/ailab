@@ -1,0 +1,12 @@
+{
+  "school": "ШУТИС",
+  "course": "Мэдээлэл холбоо",
+  "students": [
+    {"name": "Бат", "age": 20, "major": "Программ хангамж", "scores": {"math": 88, "python": 95, "ai": 91}},
+    {"name": "Сараа", "age": 21, "major": "Мэдээллийн технологи", "scores": {"math": 76, "python": 82, "ai": 79}},
+    {"name": "Тэмүүлэн", "age": 19, "major": "Программ хангамж", "scores": {"math": 93, "python": 89, "ai": 96}},
+    {"name": "Номин", "age": 22, "major": "Сүлжээ", "scores": {"math": 65, "python": 71, "ai": 68}},
+    {"name": "Ганаа", "age": 20, "major": "Мэдээллийн технологи", "scores": {"math": 58, "python": 64, "ai": 55}},
+    {"name": "Анужин", "age": 21, "major": "Программ хангамж", "scores": {"math": 84, "python": 90, "ai": 87}}
+  ]
+}

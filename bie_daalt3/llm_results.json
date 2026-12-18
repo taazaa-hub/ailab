@@ -1,0 +1,41 @@
+{
+  "GPT-2": {
+    "parameters_million": 124.4,
+    "tokens_per_second": 2.3,
+    "bits_per_character": {
+      "Англи": 0.98,
+      "Монгол": 5.73
+    },
+    "tokens_in_mongolian_text": 95,
+    "texts": {
+      "Англи": "The history of Mongolia begins with the early days when Mongolians were largely independent, but also began to colonize and establish their own territory. The Mongols' first major conquest was in 1285 by King Surya III (1252-1310), who conquered his homeland after being defeated at Khabarovsk against a",
+      "Монгол": "Монголын түүхийн тухай предсквяльм.\nThe official news agency, SANA/Pravda (Russia), reported that the Russian soldiers in Chechnya have been detained for allegedly collaborating with ISIS fighters during an operation to recapture their territory from militants on Monday night and"
+    }
+  },
+  "SmolLM2 (Llama архитектур)": {
+    "parameters_million": 134.5,
+    "tokens_per_second": 10.6,
+    "bits_per_character": {
+      "Англи": 0.75,
+      "Монгол": 5.33
+    },
+    "tokens_in_mongolian_text": 77,
+    "texts": {
+      "Англи": "The history of Mongolia begins with the rise and fall of nomadic tribes, which were primarily hunter-gatherer societies. The early Mongolian people lived in a variety of environments: from coastal plains to mountains; they farmed crops such as barley, wheat, and flax.\nIn ancient times, Mongolia was inhabited by several different ethnic groups that",
+      "Монгол": "Монголын түүхийн тухайникір работать в еледженет зелановщикам, перспокриваемог дэтом моря с нашли бит.\nВ Среста"
+    }
+  },
+  "Qwen2.5-1.5B": {
+    "parameters_million": 1543.7,
+    "tokens_per_second": 2.9,
+    "bits_per_character": {
+      "Англи": 0.49,
+      "Монгол": 2.33
+    },
+    "tokens_in_mongolian_text": 51,
+    "texts": {
+      "Англи": "The history of Mongolia begins with the Mongol Empire, which was founded by Genghis Khan in 1206. The empire extended across Asia and northern Africa until it was conquered during the Battle of Mohi (also known as \"Battle of Köse Dagh\") on May 4–5, 12",
+      "Монгол": "Монголын түүхийн тухай\n\nThe Mongols were a nomadic Turkic people who lived in Central Asia and the steppe regions of Eurasia from about 1206 to their defeat by China's Ming dynasty (1385–1644) at the Battle of Ghazna. They are"
+    }
+  }
+}

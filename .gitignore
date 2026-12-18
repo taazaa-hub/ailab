@@ -1,0 +1,21 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Bundled Java (install separately)
+oracleJdk-*/
+
+# MNIST (re-downloadable)
+bie_daalt3/data/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
